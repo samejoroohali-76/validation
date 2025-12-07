@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample HTML Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+body {
+    margin: 0;
+}
+.text1 {
+color: red;
+text-decoration: overline;
+}
+.text2 {
+color: #71ffb0;
+text-decoration: line-through;
+}
+.text3 {
+color: rgb(70, 98, 120);
+text-decoration: underline;
+}
+.text4 {
+color: rgba(0, 0, 0, 0.4);
+text-decoration: underline overline;
+}
+.p1 {
+font-family: "Times New Roman", Times, serif;
+}
+.p2 {
+font-family: Arial, Helvetica, sans-serif;
+}
+</style>
+
+<body>
+
+    <form name="myForm" onsubmit="validateForm();">
+        <label for="fname">Name:</label>
+        <input type="text" name="fname" id="fname" placeholder="Enter your name">
+        <label for="id1">Age:</label>
+        <input id="id1" type="number" min="18" placeholder="Enter your age">
+        <input type="submit" value="Login">
+        <p id="message"></p>
+    </form>
+    <script>
+    function validateForm() {
+        var x = document.forms["myForm"]["fname"].value;
+        var y = document.forms["myForm"]["id1"].value;
+        if (x == "" || y == "") {
+            alert("Name/ age cannot be empty");
+            return false;
+        }
+        else {
+            alert("Successfully logged in");
+        }
+    }
+    </script>
+
+
+
+</body>
+</html>
